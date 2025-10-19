@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Sign in - Car Parking</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="site-title">Sign in</div>
+        <div class="user-panel"><a class="link" href="/">Home</a></div>
+      </header>
+
+      <div class="card">
+        <h2>Login</h2>
+        <label class="label">Email</label>
+        <input id="loginEmail" class="input" />
+        <label class="label">Password</label>
+        <input id="loginPassword" class="input" type="password" />
+        <button id="loginBtn" class="btn">Login</button>
+        <div id="loginMsg" class="small"></div>
+      </div>
+
+      <div class="card">
+        <h2>Register</h2>
+        <label class="label">Email</label>
+        <input id="regEmail" class="input" />
+        <label class="label">Password</label>
+        <input id="regPassword" class="input" type="password" />
+        <label class="label">Full name</label>
+        <input id="regName" class="input" />
+        <button id="regBtn" class="btn">Register</button>
+        <div id="regMsg" class="small"></div>
+      </div>
+
+      <div class="footer small">Built for demo — not production</div>
+    </div>
+
+    <script src="/login.js"></script>
+  </body>
+</html>

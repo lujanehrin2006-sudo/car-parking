@@ -1,0 +1,68 @@
+/* Polished theme for Car Parking Reservation */
+:root{
+  --bg: #0f1724; /* deep slate */
+  --panel: linear-gradient(180deg,#0b1220 0%, #071025 100%);
+  --card: #0b1220;
+  --muted: #9aa4b2;
+  --accent: #38bdf8; /* sky-400 */
+  --accent-2: #60a5fa; /* blue-400 */
+  --success: #10b981;
+  --danger: #f97316;
+  --glass: rgba(255,255,255,0.03);
+  --radius:14px;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: radial-gradient(1200px 400px at 10% 10%, rgba(96,165,250,0.06), transparent), var(--bg);
+  color: #e6eef6;
+  margin:0; padding:2rem;
+}
+.container{max-width:var(--max-width);margin:0 auto}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem}
+.site-title{font-size:1.25rem;font-weight:700;color:var(--accent)}
+.user-panel a, .user-panel span{color:var(--accent);text-decoration:none}
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: var(--radius);
+  padding:1rem; margin-bottom:1rem;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+.grid{display:grid;grid-template-columns:1fr 420px;gap:1rem}
+@media (max-width:980px){.grid{grid-template-columns:1fr}}
+.lot{background:var(--glass);padding:1rem;border-radius:12px;margin-bottom:0.75rem;border:1px solid rgba(255,255,255,0.03)}
+.lot strong{display:block;font-size:1.05rem;color:#eaf6ff}
+.lot .meta{font-size:.9rem;color:var(--muted);margin-top:4px}
+.label{display:block;font-size:0.9rem;color:var(--muted);margin-top:0.5rem}
+.input, select{width:100%;padding:0.65rem;border-radius:10px;border:1px solid rgba(255,255,255,0.06);margin-top:0.4rem;background:transparent;color:inherit}
+.input:focus{outline:none;box-shadow:0 0 0 4px rgba(56,189,248,0.06);border-color:var(--accent-2)}
+.btn{display:inline-block;padding:0.6rem 1rem;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#04294b;border:none;cursor:pointer;font-weight:600}
+.btn.secondary{background:transparent;color:var(--accent);border:1px solid rgba(255,255,255,0.06)}
+.btn.danger{background:linear-gradient(90deg,var(--danger),#ff7a3b);color:#fff}
+.btn:active{transform:translateY(1px)}
+.spots ul{list-style:none;padding-left:0;margin:0}
+.spots li{padding:0.3rem 0;border-bottom:1px dashed rgba(255,255,255,0.02);font-size:0.95rem}
+.small{font-size:0.85rem;color:var(--muted)}
+.footer{margin-top:2rem;text-align:center;color:var(--muted);font-size:0.9rem}
+.link{color:var(--accent);text-decoration:none}
+
+/* Bookings */
+.bookings-list{list-style:none;padding-left:0;margin:0}
+.bookings-list li{padding:0.8rem;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));border:1px solid rgba(255,255,255,0.02);margin-bottom:0.6rem}
+.booking-meta{display:flex;justify-content:space-between;align-items:center}
+.booking-title{font-weight:700;color:#eaf6ff}
+.badge{display:inline-block;padding:0.22rem 0.5rem;border-radius:999px;font-size:0.75rem;font-weight:700}
+.badge.booked{background:rgba(56,189,248,0.12);color:var(--accent)}
+.badge.checked_in{background:rgba(16,185,129,0.12);color:var(--success)}
+.badge.completed{background:rgba(96,165,250,0.06);color:var(--accent-2)}
+.badge.cancelled{background:rgba(249,115,22,0.08);color:var(--danger)}
+
+/* responsive tweaks for forms */
+.card h2{margin-top:0;margin-bottom:0.5rem}
+.site-title small{display:block;font-size:0.8rem;color:var(--muted)}
+
+/* utility */
+.muted{color:var(--muted)}
+.right{text-align:right}

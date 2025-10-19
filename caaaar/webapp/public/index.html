@@ -1,0 +1,51 @@
+ <!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Car Parking Reservation</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="C:\Users\DELL\Desktop\caaaar\webapp\styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="site-title">Car Parking Reservation</div>
+        <div id="userPanel" class="user-panel"><a class="link" href="C:\Users\DELL\Desktop\caaaar\webapp\public/login.html">Sign in / Register</a></div>
+      </header>
+
+      <div class="grid">
+        <main>
+          <section id="lots">
+            <h2>Parking Lots</h2>
+            <div id="lotsList"></div>
+          </section>
+
+          <section id="reserve" class="card">
+            <h2>Make a reservation</h2>
+            <label class="label">Vehicle (sample IDs are in sample data)</label>
+            <input id="vehicleId" class="input" placeholder="v-alice-1" />
+            <label class="label">Spot ID</label>
+            <input id="spotId" class="input" placeholder="spot-p1" />
+            <label class="label">Start date & time</label>
+            <input id="startTime" class="input" type="datetime-local" />
+            <label class="label">End date & time</label>
+            <input id="endTime" class="input" type="datetime-local" />
+            <button id="createBtn" class="btn">Create Reservation</button>
+            <div id="reserveResult" class="small"></div>
+          </section>
+        </main>
+
+        <aside>
+          <section id="bookings" class="card">
+            <h2>My Bookings</h2>
+            <div id="bookingsList">(Sign in to see your bookings)</div>
+          </section>
+        </aside>
+      </div>
+
+      <div class="footer small">Built for demo — not production</div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
